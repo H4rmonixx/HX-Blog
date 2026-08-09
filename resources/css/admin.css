@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --color-sapphire-sky-50: #e9f1fb;
+  --color-sapphire-sky-100: #d4e3f7;
+  --color-sapphire-sky-200: #a9c6ef;
+  --color-sapphire-sky-300: #7eaae7;
+  --color-sapphire-sky-400: #538ddf;
+  --color-sapphire-sky-500: #2871d7;
+  --color-sapphire-sky-600: #205aac;
+  --color-sapphire-sky-700: #184481;
+  --color-sapphire-sky-800: #102d56;
+  --color-sapphire-sky-900: #08172b;
+  --color-sapphire-sky-950: #06101e;
+}
